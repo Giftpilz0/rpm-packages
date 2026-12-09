@@ -1,6 +1,6 @@
-%global commit0 cdd93aa124872d7e6e13a8bac95522e688d7583d
+%global commit0 7aa0d0ea570a4d71cc709586a0a709ea9ca97a3a
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
-%global commitdate 20261205
+%global commitdate 20261209
 
 %bcond_without check
 
