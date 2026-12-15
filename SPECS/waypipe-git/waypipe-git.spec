@@ -1,6 +1,6 @@
-%global commit0 9ae2be464841bed10eebd6c64145fdaec4961b06
+%global commit0 243ac16067dda3b93455a26f7ecaff59d60bdc83
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
-%global commitdate 20261208
+%global commitdate 20261215
 
 Name:           waypipe-git
 Version:        0.11.3
