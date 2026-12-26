@@ -1,9 +1,9 @@
-%global commit0 a656988d69e05f6f568158ab9cf7c9e2bc70571b
+%global commit0 9a8cb2d334708d72c698b8e223cad92acd7e0695
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 %global commitdate 20261224
 
 Name:           waypipe-git
-Version:        0.11.3
+Version:        0.11.4
 Release:        %autorelease -s %{commitdate}git%{shortcommit0}
 Summary:        Wayland application forwarding proxy
 
